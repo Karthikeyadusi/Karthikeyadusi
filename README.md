@@ -54,6 +54,11 @@ I learn by trying, breaking things, and tracing problems back until they make se
 
 > Build it to find out. Then find out why it did that.
 
+
+### 🐍 The contribution snake
+
+![GitHub contribution snake](https://raw.githubusercontent.com/Karthikeyadusi/Karthikeyadusi/output/github-contribution-grid-snake.svg)
+
 ---
 
 <div align="center">
